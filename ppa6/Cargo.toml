@@ -2,6 +2,10 @@
 name = "ppa6"
 version = "0.1.0"
 edition = "2021"
+license = "ISC"
+authors = ["Benjamin Stürz <benni@stuerz.xyz>"]
+description = "Library for interfacing with PeriPage A6 printers"
+repository = "https://github.com/realchonk/ppa6"
 
 [features]
 default = ["usb", "file"]

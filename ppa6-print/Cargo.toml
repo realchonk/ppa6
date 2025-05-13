@@ -2,6 +2,10 @@
 name = "ppa6-print"
 version = "0.1.0"
 edition = "2021"
+license = "ISC"
+authors = ["Benjamin Stürz <benni@stuerz.xyz>"]
+description = "Program for interfacing with PeriPage A6 printers"
+repository = "https://github.com/realchonk/ppa6"
 
 [dependencies]
 anyhow = "1.0.95"
